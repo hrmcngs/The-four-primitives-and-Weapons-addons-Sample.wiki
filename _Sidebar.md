@@ -7,6 +7,7 @@
 - [[04-鞘モデル]]
 - [[05-他MODと連携する]]
 - [[06-コピペ用テンプレート]]
+- [[07-コマンドでアドオンを編集する]]
 
 ---
 [本体MOD](https://github.com/Drowse-Lab/The-four-primitives-and-Weapons)
